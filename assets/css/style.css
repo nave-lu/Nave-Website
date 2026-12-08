@@ -1737,12 +1737,11 @@ a.client-card:hover {
     position: absolute;
     right: 10px;
     bottom: 10px;
-    padding: 3px 9px;
-    border-radius: 999px;
-    background: rgba(9, 0, 64, 0.6);
     color: #fff;
     font-size: 0.7rem;
     line-height: 1.4;
+    /* kee Kascht, just e liichte Schied, domat et op hellem Grond liesbar bleift */
+    text-shadow: 0 1px 3px rgba(0, 0, 0, 0.7);
 }
 
 .press-text {
@@ -3577,9 +3576,8 @@ a.req:hover {
     }
 
     .press-photo figcaption {
-        right: 6px;
+        right: 8px;
         bottom: 6px;
-        padding: 2px 7px;
         font-size: 0.62rem;
     }
 
