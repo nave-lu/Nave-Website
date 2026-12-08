@@ -493,7 +493,7 @@
     }
 
     /* ==================================================================
-       6. MODALEN (Kontakt, Richtlinnen)
+       6. MODALEN (Kontakt)
        ================================================================== */
     let lastFocus = null;
 
@@ -562,19 +562,6 @@
             const modal = $('#contactModal');
             if (topic) setTopic($('form', modal), topic);
             openModal(modal, opener);
-        });
-
-        // Richtlinnen
-        document.addEventListener('click', e => {
-            const link = e.target.closest('[data-policy]');
-            if (!link) return;
-            e.preventDefault();
-            const policy = POLICIES[link.dataset.policy];
-            const modal = $('#policyModal');
-            if (!policy || !modal) return;
-            $('#policyTitle').textContent = policy.title;
-            $('#policyContent').innerHTML = policy.content;
-            openModal(modal, link);
         });
     }
 
@@ -652,12 +639,19 @@
     }
 
     /* ==================================================================
-       8. COOKIE-BANNER
+       8. COOKIE-HIWEIS
+       D'Säit setzt keng Cookien a mécht keen Tracking. Dofir brauch et
+       keng Zoustëmmung: de Banner ass just en Hiweis. Wann Dir eng Kéier
+       Analyse, Reklamm oder extern Inhalter (YouTube, Maps …) dobäisetzt,
+       muss en etabléiert Consent-Tool hier hin (Akzeptéieren an Ofleenen
+       gläichwäerteg) an d'Cookie-Politik muss aktualiséiert ginn.
        ================================================================== */
     function initCookie() {
         const banner = $('.cookie');
         if (!banner) return;
-        if (store.get('cookiesAccepted')) {
+        // Ale Schlëssel vum fréiere "Akzeptéieren"-Banner ewechmaachen
+        try { localStorage.removeItem('cookiesAccepted'); } catch (e) { /* egal */ }
+        if (store.get('cookieNoticeClosed')) {
             banner.remove();
             return;
         }
@@ -671,8 +665,8 @@
             reserve();
             if (ro) ro.observe(banner);
         }, 1200);
-        $('[data-cookie-accept]', banner).addEventListener('click', () => {
-            store.set('cookiesAccepted', 'true');
+        $('[data-cookie-close]', banner).addEventListener('click', () => {
+            store.set('cookieNoticeClosed', '1');
             banner.classList.remove('is-visible');
             body.classList.remove('has-cookie');
             if (ro) ro.disconnect();
@@ -714,70 +708,15 @@
     }
 
     /* ==================================================================
-       10. RICHTLINNEN (Text op Englesch, wéi bis elo)
+       10. VIDEOEN: bei "Beweegung reduzéieren" net automatesch ofspillen
        ================================================================== */
-    const POLICIES = {
-        cookies: {
-            title: 'Cookie Policy',
-            content: `
-                <p><strong>Effective Date: October 21, 2025</strong></p>
-                <h3>1. Introduction</h3>
-                <p>This Cookies Policy explains how Nave ("we," "our," or "us") uses cookies and similar technologies to recognize you when you visit our website nave.lu ("Site"). It explains what these technologies are, why we use them, and your rights to control our use of them.</p>
-                <h3>2. What Are Cookies?</h3>
-                <p>Cookies are small data files that are placed on your device when you visit a website. Cookies allow the website to recognize your device and remember certain information about your visit, such as your preferences or login status.</p>
-                <h3>3. How We Use Cookies</h3>
-                <p>We use cookies for several reasons, including:</p>
-                <p>Essential Cookies: These cookies are necessary for the website to function properly and enable basic features like navigation.</p>
-                <p>Performance Cookies: These cookies collect information about how visitors use our Site to help us improve its performance.</p>
-                <p>Functional Cookies: These cookies allow us to remember choices you make (like your language preference) to enhance your experience.</p>
-                <p>Advertising and Tracking Cookies: We may use cookies to track your activities on our Site for targeted advertising purposes.</p>
-                <h3>4. Third-Party Cookies</h3>
-                <p>We may allow third-party service providers, such as advertising partners or analytics providers, to place cookies on your device. These third parties may use their cookies to collect information about your visits to our Site and other websites.</p>
-                <h3>5. Managing Cookies</h3>
-                <p>You have the right to accept or reject cookies. Most web browsers are set to accept cookies by default. However, you can change your browser settings to block or delete cookies if you prefer.</p>
-                <p>Please note that blocking or deleting cookies may impact your experience on the Site, and some features may not work as intended.</p>
-                <h3>6. Changes to This Cookies Policy</h3>
-                <p>We may update this Cookies Policy from time to time. When we do, we will post the updated policy on this page, and the "Effective Date" will be revised accordingly. Please review this policy periodically to stay informed about our use of cookies.</p>
-                <h3>7. Contact Us</h3>
-                <p>If you have any questions about this Cookies Policy or how we use cookies, please contact us at:</p>
-                <p>Nave</p>
-                <p>Email: info@nave.lu</p>
-                <p>Website: nave.lu</p>`
-        },
-        terms: {
-            title: 'Terms of Use',
-            content: `
-                <p><strong>Effective Date: October 21, 2025</strong></p>
-                <h3>1. Acceptance of Terms</h3>
-                <p>By accessing or using the website nave.lu ("Site"), operated by Nave ("we," "our," or "us"), you agree to comply with and be bound by these Terms of Use. If you do not agree to these terms, please do not use this Site.</p>
-                <h3>2. Changes to Terms</h3>
-                <p>Nave reserves the right to modify, update, or revise these Terms of Use at any time without prior notice. All changes will be posted on this page, and the "Effective Date" will be updated accordingly. It is your responsibility to review these Terms periodically.</p>
-                <h3>3. Use of the Site</h3>
-                <p>You agree to use the Site only for lawful purposes and in accordance with these Terms. You may not use the Site:</p>
-                <p>In any way that violates any applicable local, national, or international law or regulation.</p>
-                <p>To transmit any content that is harmful, threatening, abusive, defamatory, or otherwise objectionable.</p>
-                <p>To interfere with or disrupt the functioning of the Site, servers, or networks.</p>
-                <h3>4. User Account</h3>
-                <p>To access certain features of the Site, you may be required to create an account. You are responsible for maintaining the confidentiality of your account credentials and for all activities that occur under your account. You agree to notify us immediately if you suspect any unauthorized use of your account.</p>
-                <h3>5. Intellectual Property</h3>
-                <p>All content on the Site, including but not limited to text, graphics, logos, images, and software, is the property of Nave and is protected by copyright and other intellectual property laws. You may not use any content from the Site without prior written permission from Nave.</p>
-                <h3>6. Limitation of Liability</h3>
-                <p>To the fullest extent permitted by applicable law, Nave is not liable for any direct, indirect, incidental, special, or consequential damages arising from the use of or inability to use the Site, including any loss of data or profits.</p>
-                <h3>7. Privacy</h3>
-                <p>Your use of the Site is also governed by our Privacy Policy, which outlines how we collect, use, and protect your personal information.</p>
-                <h3>8. Third-Party Links</h3>
-                <p>The Site may contain links to third-party websites. Nave is not responsible for the content, privacy practices, or any other aspect of such websites. We encourage you to review the terms and privacy policies of any third-party sites you visit.</p>
-                <h3>9. Termination</h3>
-                <p>Nave reserves the right to suspend or terminate your access to the Site at any time, without notice, for conduct that violates these Terms of Use or is harmful to other users, the Site, or our operations.</p>
-                <h3>10. Governing Law</h3>
-                <p>These Terms of Use are governed by and construed in accordance with the laws of Luxembourg. Any disputes arising from or related to the Site will be subject to the exclusive jurisdiction of the courts of Luxembourg.</p>
-                <h3>11. Contact Information</h3>
-                <p>If you have any questions about these Terms of Use, please contact us at:</p>
-                <p>Nave</p>
-                <p>Email: info@nave.lu</p>
-                <p>Website: nave.lu</p>`
-        }
-    };
+    function initVideos() {
+        if (!REDUCED) return;
+        $$('video[autoplay]').forEach(video => {
+            video.removeAttribute('autoplay');
+            video.pause();
+        });
+    }
 
     /* ==================================================================
        START
@@ -793,6 +732,7 @@
             initModals();
             initForms();
             initCookie();
+            initVideos();
             initCalculator();
             initPointerEffects();
 

@@ -2800,14 +2800,57 @@ a.contact-item:hover {
     margin-inline: auto;
 }
 
+.policy-content h2,
 .policy-content h3 {
     margin: 24px 0 8px;
     color: var(--navy);
     font-size: 1.1rem;
 }
 
-.policy-content p + p {
+.policy-content p + p,
+.policy-content p + ul,
+.policy-content ul + p,
+.policy-content table + p,
+.policy-content p + table {
     margin-top: 0.6em;
+}
+
+.policy-content ul {
+    display: grid;
+    gap: 0.4em;
+    padding-left: 1.2em;
+    list-style: disc;
+}
+
+.policy-content table {
+    width: 100%;
+    border-collapse: collapse;
+    font-size: 0.9rem;
+}
+
+.policy-content th,
+.policy-content td {
+    padding: 10px 12px 10px 0;
+    border-bottom: 1px solid rgba(9, 0, 64, 0.12);
+    text-align: left;
+    vertical-align: top;
+}
+
+.policy-content th {
+    color: var(--navy);
+    font-weight: 600;
+}
+
+.policy-content code {
+    font-size: 0.85em;
+    white-space: nowrap;
+}
+
+@media (max-width: 700px) {
+    .policy-content code {
+        white-space: normal;
+        overflow-wrap: anywhere;
+    }
 }
 
 /* ---------- Cookie-Banner ---------- */

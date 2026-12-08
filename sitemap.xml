@@ -322,7 +322,7 @@
   </url>
   <url>
     <loc>https://nave.lu/privacy.html</loc>
-    <lastmod>2026-11-07</lastmod>
+    <lastmod>2026-12-08</lastmod>
     <priority>0.3</priority>
     <xhtml:link rel="alternate" hreflang="lb" href="https://nave.lu/privacy.html"/>
     <xhtml:link rel="alternate" hreflang="de" href="https://nave.lu/de/privacy.html"/>
@@ -332,7 +332,7 @@
   </url>
   <url>
     <loc>https://nave.lu/de/privacy.html</loc>
-    <lastmod>2026-11-07</lastmod>
+    <lastmod>2026-12-08</lastmod>
     <priority>0.3</priority>
     <xhtml:link rel="alternate" hreflang="lb" href="https://nave.lu/privacy.html"/>
     <xhtml:link rel="alternate" hreflang="de" href="https://nave.lu/de/privacy.html"/>
@@ -342,7 +342,7 @@
   </url>
   <url>
     <loc>https://nave.lu/fr/privacy.html</loc>
-    <lastmod>2026-11-07</lastmod>
+    <lastmod>2026-12-08</lastmod>
     <priority>0.3</priority>
     <xhtml:link rel="alternate" hreflang="lb" href="https://nave.lu/privacy.html"/>
     <xhtml:link rel="alternate" hreflang="de" href="https://nave.lu/de/privacy.html"/>
@@ -352,7 +352,7 @@
   </url>
   <url>
     <loc>https://nave.lu/en/privacy.html</loc>
-    <lastmod>2026-11-07</lastmod>
+    <lastmod>2026-12-08</lastmod>
     <priority>0.3</priority>
     <xhtml:link rel="alternate" hreflang="lb" href="https://nave.lu/privacy.html"/>
     <xhtml:link rel="alternate" hreflang="de" href="https://nave.lu/de/privacy.html"/>
@@ -479,5 +479,125 @@
     <xhtml:link rel="alternate" hreflang="fr" href="https://nave.lu/fr/ai-agents.html"/>
     <xhtml:link rel="alternate" hreflang="en" href="https://nave.lu/en/ai-agents.html"/>
     <xhtml:link rel="alternate" hreflang="x-default" href="https://nave.lu/ai-agents.html"/>
+  </url>
+  <url>
+    <loc>https://nave.lu/legal-notice.html</loc>
+    <lastmod>2026-12-08</lastmod>
+    <priority>0.3</priority>
+    <xhtml:link rel="alternate" hreflang="lb" href="https://nave.lu/legal-notice.html"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://nave.lu/de/legal-notice.html"/>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://nave.lu/fr/legal-notice.html"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://nave.lu/en/legal-notice.html"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://nave.lu/legal-notice.html"/>
+  </url>
+  <url>
+    <loc>https://nave.lu/de/legal-notice.html</loc>
+    <lastmod>2026-12-08</lastmod>
+    <priority>0.3</priority>
+    <xhtml:link rel="alternate" hreflang="lb" href="https://nave.lu/legal-notice.html"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://nave.lu/de/legal-notice.html"/>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://nave.lu/fr/legal-notice.html"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://nave.lu/en/legal-notice.html"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://nave.lu/legal-notice.html"/>
+  </url>
+  <url>
+    <loc>https://nave.lu/fr/legal-notice.html</loc>
+    <lastmod>2026-12-08</lastmod>
+    <priority>0.3</priority>
+    <xhtml:link rel="alternate" hreflang="lb" href="https://nave.lu/legal-notice.html"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://nave.lu/de/legal-notice.html"/>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://nave.lu/fr/legal-notice.html"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://nave.lu/en/legal-notice.html"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://nave.lu/legal-notice.html"/>
+  </url>
+  <url>
+    <loc>https://nave.lu/en/legal-notice.html</loc>
+    <lastmod>2026-12-08</lastmod>
+    <priority>0.3</priority>
+    <xhtml:link rel="alternate" hreflang="lb" href="https://nave.lu/legal-notice.html"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://nave.lu/de/legal-notice.html"/>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://nave.lu/fr/legal-notice.html"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://nave.lu/en/legal-notice.html"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://nave.lu/legal-notice.html"/>
+  </url>
+  <url>
+    <loc>https://nave.lu/cookies.html</loc>
+    <lastmod>2026-12-08</lastmod>
+    <priority>0.3</priority>
+    <xhtml:link rel="alternate" hreflang="lb" href="https://nave.lu/cookies.html"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://nave.lu/de/cookies.html"/>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://nave.lu/fr/cookies.html"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://nave.lu/en/cookies.html"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://nave.lu/cookies.html"/>
+  </url>
+  <url>
+    <loc>https://nave.lu/de/cookies.html</loc>
+    <lastmod>2026-12-08</lastmod>
+    <priority>0.3</priority>
+    <xhtml:link rel="alternate" hreflang="lb" href="https://nave.lu/cookies.html"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://nave.lu/de/cookies.html"/>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://nave.lu/fr/cookies.html"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://nave.lu/en/cookies.html"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://nave.lu/cookies.html"/>
+  </url>
+  <url>
+    <loc>https://nave.lu/fr/cookies.html</loc>
+    <lastmod>2026-12-08</lastmod>
+    <priority>0.3</priority>
+    <xhtml:link rel="alternate" hreflang="lb" href="https://nave.lu/cookies.html"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://nave.lu/de/cookies.html"/>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://nave.lu/fr/cookies.html"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://nave.lu/en/cookies.html"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://nave.lu/cookies.html"/>
+  </url>
+  <url>
+    <loc>https://nave.lu/en/cookies.html</loc>
+    <lastmod>2026-12-08</lastmod>
+    <priority>0.3</priority>
+    <xhtml:link rel="alternate" hreflang="lb" href="https://nave.lu/cookies.html"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://nave.lu/de/cookies.html"/>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://nave.lu/fr/cookies.html"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://nave.lu/en/cookies.html"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://nave.lu/cookies.html"/>
+  </url>
+  <url>
+    <loc>https://nave.lu/accessibility.html</loc>
+    <lastmod>2026-12-08</lastmod>
+    <priority>0.3</priority>
+    <xhtml:link rel="alternate" hreflang="lb" href="https://nave.lu/accessibility.html"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://nave.lu/de/accessibility.html"/>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://nave.lu/fr/accessibility.html"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://nave.lu/en/accessibility.html"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://nave.lu/accessibility.html"/>
+  </url>
+  <url>
+    <loc>https://nave.lu/de/accessibility.html</loc>
+    <lastmod>2026-12-08</lastmod>
+    <priority>0.3</priority>
+    <xhtml:link rel="alternate" hreflang="lb" href="https://nave.lu/accessibility.html"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://nave.lu/de/accessibility.html"/>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://nave.lu/fr/accessibility.html"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://nave.lu/en/accessibility.html"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://nave.lu/accessibility.html"/>
+  </url>
+  <url>
+    <loc>https://nave.lu/fr/accessibility.html</loc>
+    <lastmod>2026-12-08</lastmod>
+    <priority>0.3</priority>
+    <xhtml:link rel="alternate" hreflang="lb" href="https://nave.lu/accessibility.html"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://nave.lu/de/accessibility.html"/>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://nave.lu/fr/accessibility.html"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://nave.lu/en/accessibility.html"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://nave.lu/accessibility.html"/>
+  </url>
+  <url>
+    <loc>https://nave.lu/en/accessibility.html</loc>
+    <lastmod>2026-12-08</lastmod>
+    <priority>0.3</priority>
+    <xhtml:link rel="alternate" hreflang="lb" href="https://nave.lu/accessibility.html"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://nave.lu/de/accessibility.html"/>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://nave.lu/fr/accessibility.html"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://nave.lu/en/accessibility.html"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://nave.lu/accessibility.html"/>
   </url>
 </urlset>

@@ -1,0 +1,164 @@
+<!DOCTYPE html>
+<html lang="lb" class="no-js">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Accessibilitéit | Nave</title>
+<meta name="description" content="Wéi accessibel d’Websäit vun Nave ass, wat mir dofir maachen a wéi Dir eis eng Barrière mellt.">
+<meta name="robots" content="index, follow, max-image-preview:large">
+<link rel="canonical" href="https://nave.lu/accessibility.html">
+<link rel="alternate" hreflang="lb" href="https://nave.lu/accessibility.html">
+<link rel="alternate" hreflang="de" href="https://nave.lu/de/accessibility.html">
+<link rel="alternate" hreflang="fr" href="https://nave.lu/fr/accessibility.html">
+<link rel="alternate" hreflang="en" href="https://nave.lu/en/accessibility.html">
+<link rel="alternate" hreflang="x-default" href="https://nave.lu/accessibility.html">
+<meta name="theme-color" content="#090040">
+<meta name="author" content="Nave">
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="Nave">
+<meta property="og:locale" content="lb_LU">
+<meta property="og:locale:alternate" content="de_DE">
+<meta property="og:locale:alternate" content="fr_FR">
+<meta property="og:locale:alternate" content="en_GB">
+<meta property="og:title" content="Accessibilitéit | Nave">
+<meta property="og:description" content="Wéi accessibel d’Websäit vun Nave ass, wat mir dofir maachen a wéi Dir eis eng Barrière mellt.">
+<meta property="og:url" content="https://nave.lu/accessibility.html">
+<meta property="og:image" content="https://nave.lu/assets/img/og-image.jpg">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta property="og:image:alt" content="Nave Beyond Limits">
+<meta name="twitter:card" content="summary_large_image">
+<link rel="icon" href="favicon.ico" sizes="any">
+<link rel="icon" type="image/png" sizes="32x32" href="assets/img/favicon-32.png">
+<link rel="apple-touch-icon" href="assets/img/apple-touch-icon.png">
+<link rel="manifest" href="site.webmanifest">
+<link rel="preload" href="assets/fonts/inter-latin-wght-normal.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="stylesheet" href="assets/css/style.css?v=acadce9cb7">
+<script>(function(d){d.className=d.className.replace('no-js','js');try{if(sessionStorage.getItem('naveIntro'))d.classList.add('intro-seen')}catch(e){}setTimeout(function(){if(!window.NAVE_READY){d.classList.remove('js')}},6000)})(document.documentElement);</script>
+<script>(function(){try{var D={lb:'',de:'de/',fr:'fr/',en:'en/'},H={lu:'lb',de:'de',fr:'fr',en:'en'},l=location,q=new URLSearchParams(l.search),p=q.get('lang'),s=localStorage.getItem('selectedLang'),t=H[p]||(p===null&&!document.referrer&&H[s]);q.delete('lang');var r=q.toString()?'?'+q:'';if(t&&t!==document.documentElement.lang){l.replace(l.pathname.replace(/\/(?:(?:de|fr|en)\/)?([^\/]*)$/,'/'+D[t]+'$1')+r+l.hash)}else if(p!==null){history.replaceState(null,'',l.pathname+r+l.hash)}}catch(e){}})();</script>
+<script src="assets/js/i18n.js?v=acadce9cb7" defer></script>
+<script src="assets/js/main.js?v=acadce9cb7" defer></script>
+</head>
+<body data-page="accessibility" data-path="accessibility.html">
+
+<a class="skip-link" href="#main" data-i18n="a11y.skip">Direkt zum Inhalt</a>
+<div class="intro" id="intro" aria-hidden="true">
+    <img class="intro-logo" src="assets/img/nave-logo.webp" alt="" width="560" height="220">
+    <div class="intro-track"><i></i></div>
+</div>
+<div class="cursor-dot" aria-hidden="true"></div>
+
+<header class="site-header">
+    <div class="header-inner">
+        <a class="brand" href="./" aria-label="Haaptsäit vun Nave" data-i18n-attr="aria-label:a11y.home">
+            <img src="assets/img/nave-logo.webp" alt="Nave" width="112" height="44">
+        </a>
+        <nav class="main-nav" aria-label="Haaptnavigatioun" data-i18n-attr="aria-label:a11y.mainnav">
+            <ul>
+                <li><a href="./"><span data-i18n="nav.home">Haaptsäit</span></a></li>
+                <li><a href="services.html"><span data-i18n="nav.services">Servicer</span></a></li>
+                <li><a href="process.html"><span data-i18n="nav.process">Prozess</span></a></li>
+                <li><a href="references.html"><span data-i18n="nav.references">Referenzen</span></a></li>
+                <li><a href="team.html"><span data-i18n="nav.team">Ekipp</span></a></li>
+                <li><a href="contact.html"><span data-i18n="nav.contact">Kontakt</span></a></li>
+            </ul>
+        </nav>
+        <div class="header-actions">
+            <div class="lang-menu">
+                <button type="button" class="lang-toggle" aria-haspopup="true" aria-expanded="false" aria-controls="langList">
+                    <svg class="icon" aria-hidden="true" focusable="false"><use href="assets/img/icons.svg?v=acadce9cb7#i-globe"></use></svg><span class="visually-hidden" data-i18n="a11y.lang">Sprooch wielen</span><span class="lang-current">LU</span><svg class="icon chev" aria-hidden="true" focusable="false"><use href="assets/img/icons.svg?v=acadce9cb7#i-chevron-down"></use></svg>
+                </button>
+                <ul class="lang-list" id="langList" role="menu" aria-label="Sprooch wielen" data-i18n-attr="aria-label:a11y.lang"><li role="none"><a role="menuitemradio" aria-checked="true" href="accessibility.html" hreflang="lb" lang="lb" data-lang="lu"><svg class="icon" aria-hidden="true" focusable="false"><use href="assets/img/icons.svg?v=acadce9cb7#i-check"></use></svg><span class="lang-name">Lëtzebuergesch</span><span class="lang-code">LU</span></a></li><li role="none"><a role="menuitemradio" aria-checked="false" href="de/accessibility.html" hreflang="de" lang="de" data-lang="de"><svg class="icon" aria-hidden="true" focusable="false"><use href="assets/img/icons.svg?v=acadce9cb7#i-check"></use></svg><span class="lang-name">Deutsch</span><span class="lang-code">DE</span></a></li><li role="none"><a role="menuitemradio" aria-checked="false" href="fr/accessibility.html" hreflang="fr" lang="fr" data-lang="fr"><svg class="icon" aria-hidden="true" focusable="false"><use href="assets/img/icons.svg?v=acadce9cb7#i-check"></use></svg><span class="lang-name">Français</span><span class="lang-code">FR</span></a></li><li role="none"><a role="menuitemradio" aria-checked="false" href="en/accessibility.html" hreflang="en" lang="en" data-lang="en"><svg class="icon" aria-hidden="true" focusable="false"><use href="assets/img/icons.svg?v=acadce9cb7#i-check"></use></svg><span class="lang-name">English</span><span class="lang-code">EN</span></a></li></ul>
+            </div>
+            <button type="button" class="btn btn-primary btn-sm header-cta" data-open-contact><svg class="icon" aria-hidden="true" focusable="false"><use href="assets/img/icons.svg?v=acadce9cb7#i-calendar-check"></use></svg><span data-i18n="cta.book">Rendez-vous huelen</span></button>
+        </div>
+    </div>
+</header>
+<script>(function(){try{var n=document.querySelector('.main-nav'),x=sessionStorage.getItem('naveNavX');if(n){n.classList.toggle('is-scrollable',n.scrollWidth>n.clientWidth+1);if(x!==null)n.scrollLeft=+x}}catch(e){}})();</script>
+
+<main id="main">
+
+<section class="page-hero " data-hero>
+    <div class="glow glow--orange" aria-hidden="true"></div>
+    <div class="glow glow--blue" aria-hidden="true"></div>
+    <div class="hero-inner">
+        <p class="eyebrow reveal">Rechtlech Informatiounen</p>
+        <h1 class="h1 split-words" data-split>Accessibilitéit</h1>
+        <p class="lead reveal" style="--d:3">Eis Websäit soll fir jiddereen benotzbar sinn.</p>
+    </div>
+</section>
+<section class="section">
+    <div class="container">
+        <div class="policy-content policy-page"><p><strong>Stand: Dezember 2026</strong></p><h2>1. Eist Zil</h2><p>Mir wëllen, datt jiddereen dës Websäit benotze kann, och Leit mat enger Behënnerung. Mir orientéieren eis um Standard WCAG 2.1, Niveau AA, deen och d’Basis vun der europäescher Norm EN 301 549 ass.</p><h2>2. Stand vun der Konformitéit</h2><p>Dës Websäit ass deelweis konform mat WCAG 2.1 AA. Mir hunn se den 8. Dezember 2026 selwer gepréift: all Säiten an alle véier Sproochen automatesch mam Tool axe-core, an dozou manuell mat der Tastatur, mat 200 % Zoom an op d’Struktur vun den Iwwerschrëften. Eng extern Iwwerpréiwung gouf et nach net.</p><h2>3. Wat mir gemaach hunn</h2><ul><li>Biller hunn en Alternativtext; reng dekorativ Elementer iwwersprange Screenreader.</li><li>Alles kann een och mat der Tastatur bedéngen, mat engem siichtbare Fokus an engem Link „Direkt zum Inhalt“.</li><li>Texter hu genuch Kontrast a bleiwe bis 200 % Zoom liesbar.</li><li>All Formulairfeld huet eng Bezeechnung; fakultativ Felder sinn esou markéiert.</li><li>D’Säiten hunn eng kloer Struktur mat Iwwerschrëften a Beräicher (Kopf, Navigatioun, Inhalt, Foussnot).</li><li>Wann Dir an Ärem System „Beweegung reduzéieren“ ageschalt hutt, lafe keng Animatiounen a Videoe starten net vum selwen.</li><li>Videoen hunn Bedienelementer a kënnen all Moment gestoppt ginn.</li></ul><h2>4. Bekannt Aschränkungen</h2><ul><li>D’App-Videoen op de Referenzsäiten (SauerBeen, Blackstar Mersch) hu Musek an Texter am Bild, déi et nëmmen op Lëtzebuergesch gëtt. Eng Textversioun vun de Videoe feelt nach.</li><li>Websäite vun aneren, op déi mir verlinken (zum Beispill den App Store), hu mir net am Grëff.</li></ul><h2>5. Problem mellen</h2><p>Wann Dir op eng Barrière stousst oder en Inhalt an enger anerer Form braucht, schreift eis op <a href="mailto:info@nave.lu">info@nave.lu</a> oder rufft eis un op <a href="tel:+352621467821">+352 621 467 821</a>. Mir äntweren esou séier wéi méiglech a schécken Iech d’Informatioun an enger Form, déi Dir benotze kënnt.</p><h2>6. Opsiichtsautoritéit</h2><p>Zu Lëtzebuerg iwwerwaacht d’Office de la surveillance de l’accessibilité des produits et services (OSAPS) d’Accessibilitéit vu Produkter a Servicer: <a href="https://accessibilite-produits-services.public.lu" target="_blank" rel="noopener noreferrer">accessibilite-produits-services.public.lu</a>.</p></div>
+    </div>
+</section>
+</main>
+
+<footer class="site-footer">
+    <section class="footer-cta" id="contact" aria-labelledby="footerCtaTitle">
+        <div class="glow glow--blue" aria-hidden="true"></div>
+        <h2 class="h2 reveal" id="footerCtaTitle" data-i18n="footer.cta.title">Loosst eis zesummen ufänken</h2>
+        <p class="lead reveal" data-i18n="footer.cta.text" style="--d:1">Erzielt eis vun Ärem Projet. Dat éischt Gespréich ass gratis an ouni Engagement.</p>
+        <div class="hero-actions reveal" style="--d:2">
+            <button type="button" class="btn btn-primary" data-open-contact data-i18n="cta.free">Gratis Gespréich ufroen</button>
+        </div>
+    </section>
+    <div class="footer-main">
+        <div class="footer-brand">
+            <img src="assets/img/nave-logo.webp" alt="Nave" width="128" height="50" loading="lazy">
+            <p data-i18n="footer.about">Nave entwéckelt Websäiten, Online-Shops, Applikatiounen a KI-Agente fir Betriber zu Lëtzebuerg. Vu Fouhren bei Diekirch aus schaffe mir fir dat ganzt Land.</p>
+        </div>
+        <div class="footer-col">
+            <h2 data-i18n="footer.nav">Navigatioun</h2>
+            <ul><li><a href="./"><span data-i18n="nav.home">Haaptsäit</span></a></li><li><a href="services.html"><span data-i18n="nav.services">Servicer</span></a></li><li><a href="process.html"><span data-i18n="nav.process">Prozess</span></a></li><li><a href="references.html"><span data-i18n="nav.references">Referenzen</span></a></li><li><a href="team.html"><span data-i18n="nav.team">Ekipp</span></a></li><li><a href="contact.html"><span data-i18n="nav.contact">Kontakt</span></a></li></ul>
+        </div>
+        <div class="footer-col">
+            <h2 data-i18n="footer.services">Servicer</h2>
+            <ul><li><a href="web-design.html"><span data-i18n="svc.web.short">Websäiten &amp; Online-Shops</span></a></li><li><a href="app-development.html"><span data-i18n="svc.app.short">Applikatiounen</span></a></li><li><a href="ai-agents.html"><span data-i18n="svc.ai.short">KI-Agenten</span></a></li></ul>
+        </div>
+        <div class="footer-col">
+            <h2 data-i18n="footer.contact">Kontakt</h2>
+            <ul>
+                <li><a href="mailto:info@nave.lu">info@nave.lu</a></li>
+                <li><a href="tel:+352621467821">+352&nbsp;621&nbsp;467&nbsp;821</a></li><li><a href="https://www.linkedin.com/company/naveluxembourg/" target="_blank" rel="noopener noreferrer">LinkedIn</a></li>
+                <li><address><span data-i18n="footer.location">22, Kierchestrooss<br>L-9454 Fouhren</span></address></li>
+            </ul>
+        </div>
+        <div class="footer-col">
+            <h2 data-i18n="footer.legal">Rechtlech Informatiounen</h2>
+            <ul><li><a href="legal-notice.html" data-i18n="legal.notice">Impressum</a></li><li><a href="privacy.html" data-i18n="legal.privacy">Dateschutzerklärung</a></li><li><a href="cookies.html" data-i18n="legal.cookies">Cookie-Politik</a></li><li><a href="accessibility.html" data-i18n="legal.a11y">Accessibilitéit</a></li></ul>
+        </div>
+    </div>
+    <div class="footer-bottom">
+        <nav class="breadcrumb" aria-label="Breadcrumb" data-i18n-attr="aria-label:a11y.breadcrumb"><ol><li><a href="./">Nave</a></li><li><span aria-current="page">Accessibilitéit</span></li></ol></nav>
+        <p>&copy; <span data-year>2026</span> Nave. <span data-i18n="footer.rights">All Rechter reservéiert.</span></p>
+    </div>
+</footer>
+
+<div class="modal" id="contactModal" role="dialog" aria-modal="true" aria-labelledby="contactModalTitle">
+    <div class="modal-panel">
+        <div class="modal-head"><h2 class="h3" id="contactModalTitle" data-i18n="cta.book">Rendez-vous huelen</h2><button type="button" class="modal-close" data-close aria-label="Zoumaachen" data-i18n-attr="aria-label:a11y.close">&times;</button></div>
+        <p class="modal-intro" data-i18n="form.intro">Schreift eis kuerz, ëm wat et geet. Mir mellen eis bannent 24 Stonnen.</p>
+        <form class="contact-form" data-contact-form novalidate>
+    <div class="field-row"><div class="field"><label for="m-firstName" data-i18n="form.firstName">Virnumm</label><input id="m-firstName" name="firstName" type="text" autocomplete="given-name" required></div><div class="field"><label for="m-lastName" data-i18n="form.lastName">Numm</label><input id="m-lastName" name="lastName" type="text" autocomplete="family-name" required></div></div>
+    <div class="field-row"><div class="field"><label for="m-email" data-i18n="form.email">E-Mail</label><input id="m-email" name="email" type="email" autocomplete="email" required></div><div class="field"><label for="m-phone" data-i18n="form.phone">Telefonsnummer (fakultativ)</label><input id="m-phone" name="phone" type="tel" autocomplete="tel"></div></div>
+    <div class="field"><label for="m-company" data-i18n="form.company">Firma (fakultativ)</label><input id="m-company" name="company" type="text" autocomplete="organization"></div>
+    <div class="field"><label for="m-topic" data-i18n="form.topic">Ëm wat geet et?</label><select id="m-topic" name="topic"><option value="" data-i18n="form.topic.none">Wielt w.e.g. (fakultativ)</option><option value="website" data-i18n="form.topic.website">Websäit oder Online-Shop</option><option value="app" data-i18n="form.topic.app">Applikatioun</option><option value="ai" data-i18n="form.topic.ai">KI-Agenten an Automatisatioun</option><option value="other" data-i18n="form.topic.other">Eppes anescht</option></select></div>
+    <div class="field"><label for="m-message" data-i18n="form.message">Noriicht</label><textarea id="m-message" name="message" rows="4" required></textarea></div>
+    <input type="text" name="_honey" class="hp-field" tabindex="-1" autocomplete="off" aria-hidden="true">
+    <button type="submit" class="btn btn-primary form-submit" data-i18n="form.submit">Ufro schécken</button>
+    <p class="form-privacy" data-i18n-html="form.privacy">Mir benotzen Är Donnéeë just, fir op Är Ufro z’äntweren. Méi dozou an der <a href="privacy.html">Dateschutzerklärung</a>.</p>
+    <p class="form-status" role="status" aria-live="polite"></p>
+</form>
+    </div>
+</div>
+
+<section class="cookie" aria-label="Hiweis zu Cookien" data-i18n-attr="aria-label:cookie.aria">
+    <p data-i18n="cookie.text">Dës Websäit setzt keng Cookien a mécht keen Tracking. An Ärem Browser späichere mir just e puer technesch Astellungen, wéi Är Sproochwiel.</p>
+    <div class="cookie-actions">
+        <button type="button" class="btn btn-primary btn-sm" data-cookie-close data-i18n="cookie.close">Verstanen</button>
+        <a class="btn btn-ghost btn-sm" href="cookies.html" data-i18n="cookie.more">Méi Infoen</a>
+    </div>
+</section>
+</body>
+</html>
