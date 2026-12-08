@@ -1674,6 +1674,22 @@ a.client-card:hover {
     color: var(--navy);
 }
 
+.member-link {
+    display: inline-flex;
+    align-items: center;
+    gap: 6px;
+    margin-top: 6px;
+    color: var(--accent-ink);
+    font-size: 0.9rem;
+    font-weight: 600;
+    text-decoration: none;
+}
+
+.member-link:hover > span {
+    text-decoration: underline;
+    text-underline-offset: 3px;
+}
+
 .member-meta {
     display: block;
     margin-top: 4px;
