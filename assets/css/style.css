@@ -1697,6 +1697,152 @@ a.client-card:hover {
     font-size: 0.95rem;
 }
 
+/* Kompetenzen an Zertifikater pro Persoun. Neit Zertifikat: PDF an
+   assets/docs/, e klengt Bild vun der éischter Säit an assets/img/,
+   an an der cert-list vun där Persoun eng <li> derbäi (4 Sproochen). */
+.member-block {
+    margin-top: 18px;
+    padding-top: 16px;
+    border-top: 1px solid var(--line);
+}
+
+.member-label {
+    margin-bottom: 10px;
+    color: var(--text-2);
+    font-size: 0.74rem;
+    font-weight: 700;
+    letter-spacing: 0.06em;
+    text-transform: uppercase;
+}
+
+.skill-tags {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 6px;
+    margin: 0;
+    padding: 0;
+    list-style: none;
+}
+
+.skill-tags li {
+    padding: 5px 11px;
+    border-radius: 999px;
+    background: var(--bg-soft);
+    box-shadow: inset 0 0 0 1px var(--line);
+    color: var(--navy);
+    font-size: 0.82rem;
+    font-weight: 600;
+    line-height: 1.3;
+}
+
+.cert-list {
+    display: grid;
+    gap: 8px;
+    margin: 0;
+    padding: 0;
+    list-style: none;
+}
+
+.cert {
+    display: grid;
+    grid-template-columns: 52px minmax(0, 1fr);
+    align-items: center;
+    gap: 14px;
+    padding: 10px 12px 10px 10px;
+    border-radius: var(--radius-sm);
+    background: var(--bg-soft);
+    box-shadow: inset 0 0 0 1px var(--line);
+    color: var(--text);
+    text-decoration: none;
+    transition: box-shadow 0.3s ease, background 0.3s ease;
+}
+
+.cert:hover {
+    background: #fff;
+    box-shadow: inset 0 0 0 1px rgba(9, 0, 64, 0.18), var(--shadow-sm);
+}
+
+.cert-thumb {
+    width: 52px;
+    height: auto;
+    aspect-ratio: 240 / 310;
+    border-radius: 4px;
+    background: #fff;
+    box-shadow: 0 1px 4px rgba(9, 0, 64, 0.18);
+    object-fit: cover;
+}
+
+.cert-body {
+    display: grid;
+    gap: 2px;
+    min-width: 0;
+}
+
+.cert-title {
+    color: var(--navy);
+    font-size: 0.9rem;
+    font-weight: 700;
+    line-height: 1.3;
+}
+
+.cert-meta {
+    color: var(--text-2);
+    font-size: 0.78rem;
+    line-height: 1.35;
+}
+
+.cert-open {
+    margin-top: 4px;
+    color: var(--accent-ink);
+    font-size: 0.8rem;
+    font-weight: 600;
+}
+
+.cert:hover .cert-open {
+    text-decoration: underline;
+    text-underline-offset: 3px;
+}
+
+/* Um Handy sinn d'Kaarte schmuel: kee Virschaubild, Text iwwer déi ganz Breet */
+@media (max-width: 700px) {
+    .member-block {
+        margin-top: 12px;
+        padding-top: 12px;
+    }
+
+    .member-label {
+        margin-bottom: 8px;
+        font-size: 0.66rem;
+    }
+
+    .skill-tags {
+        gap: 4px;
+    }
+
+    .skill-tags li {
+        padding: 4px 8px;
+        font-size: 0.72rem;
+    }
+
+    .cert {
+        grid-template-columns: minmax(0, 1fr);
+        padding: 10px;
+    }
+
+    .cert-thumb {
+        display: none;
+    }
+
+    .cert-title {
+        font-size: 0.8rem;
+    }
+
+    .cert-meta,
+    .cert-open {
+        font-size: 0.72rem;
+    }
+}
+
 /* ---------- Entrevue mam Minister (Team-Säit) ---------- */
 
 .press-gallery {
@@ -1748,6 +1894,72 @@ a.client-card:hover {
     max-width: 760px;
     margin: clamp(28px, 4vw, 44px) auto 0;
     text-align: center;
+}
+
+/* ---------- Aktuell op der Haaptsäit (kuerz, de Rescht steet op der Team-Säit) ---------- */
+
+.news-feature {
+    display: grid;
+    grid-template-columns: minmax(0, 1.1fr) minmax(0, 1fr);
+    align-items: center;
+    gap: clamp(32px, 5vw, 80px);
+}
+
+.news-photo {
+    position: relative;
+    margin: 0;
+    overflow: hidden;
+    border-radius: var(--radius-xl);
+    background: var(--lavender);
+    box-shadow: var(--shadow);
+}
+
+.news-photo img {
+    display: block;
+    width: 100%;
+    height: auto;
+    aspect-ratio: 3 / 2;
+    object-fit: cover;
+}
+
+/* Fotocredit wéi op der Team-Säit: kleng an der Eck, ouni Kascht */
+.news-photo figcaption {
+    position: absolute;
+    right: 12px;
+    bottom: 10px;
+    color: #fff;
+    font-size: 0.7rem;
+    line-height: 1.4;
+    text-shadow: 0 1px 3px rgba(0, 0, 0, 0.7);
+}
+
+.news-lead {
+    margin-top: 18px;
+    color: var(--text-2);
+    font-size: clamp(1.02rem, 0.98rem + 0.2vw, 1.15rem);
+}
+
+.news-text .link-arrow {
+    margin-top: 22px;
+}
+
+@media (max-width: 960px) {
+    .news-feature {
+        grid-template-columns: minmax(0, 1fr);
+        gap: 28px;
+    }
+}
+
+@media (max-width: 700px) {
+    .news-photo {
+        border-radius: var(--radius-lg);
+    }
+
+    .news-photo figcaption {
+        right: 8px;
+        bottom: 6px;
+        font-size: 0.62rem;
+    }
 }
 
 /* ---------- Text-Block fir Google a Lieser ---------- */
