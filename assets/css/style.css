@@ -1434,10 +1434,17 @@ a.tile:hover {
 
 .client-grid {
     display: grid;
-    grid-template-columns: repeat(auto-fit, minmax(min(100%, 300px), 1fr));
+    grid-template-columns: repeat(4, minmax(0, 1fr));
     gap: 22px;
-    max-width: 960px;
     margin: 0 auto;
+}
+
+/* Tablett: 2 x 2 */
+@media (max-width: 1100px) {
+    .client-grid {
+        grid-template-columns: repeat(2, minmax(0, 1fr));
+        max-width: 760px;
+    }
 }
 
 .client-card {
@@ -1697,25 +1704,30 @@ a.client-card:hover {
     font-size: 0.95rem;
 }
 
-/* Kompetenzen an Zertifikater pro Persoun. Neit Zertifikat: PDF an
-   assets/docs/, e klengt Bild vun der éischter Säit an assets/img/,
-   an an der cert-list vun där Persoun eng <li> derbäi (4 Sproochen). */
-.member-block {
-    margin-top: 18px;
-    padding-top: 16px;
-    border-top: 1px solid var(--line);
+/* Kompetenzen als kleng Etiketten op der Foto, Zertifikater als Link
+   nieft LinkedIn. Esou bleiwen all d'Kaarten gläich grouss.
+   Kompetenzen derbäi: <ul class="member-skills"> an d'member-photo.
+   Zertifikat derbäi: PDF an assets/docs/ an e <a class="member-link">
+   mat Icon i-file an d'member-links (an allen 4 Sproochen). */
+.member-photo {
+    position: relative;
 }
 
-.member-label {
-    margin-bottom: 10px;
-    color: var(--text-2);
-    font-size: 0.74rem;
-    font-weight: 700;
-    letter-spacing: 0.06em;
-    text-transform: uppercase;
+.member-photo:has(.member-skills)::after {
+    content: "";
+    position: absolute;
+    inset: auto 0 0;
+    height: 42%;
+    background: linear-gradient(to top, rgba(9, 0, 64, 0.55), rgba(9, 0, 64, 0));
+    pointer-events: none;
 }
 
-.skill-tags {
+.member-skills {
+    position: absolute;
+    z-index: 1;
+    left: 16px;
+    right: 16px;
+    bottom: 16px;
     display: flex;
     flex-wrap: wrap;
     gap: 6px;
@@ -1724,122 +1736,45 @@ a.client-card:hover {
     list-style: none;
 }
 
-.skill-tags li {
+.member-skills li {
     padding: 5px 11px;
     border-radius: 999px;
-    background: var(--bg-soft);
-    box-shadow: inset 0 0 0 1px var(--line);
-    color: var(--navy);
-    font-size: 0.82rem;
-    font-weight: 600;
-    line-height: 1.3;
-}
-
-.cert-list {
-    display: grid;
-    gap: 8px;
-    margin: 0;
-    padding: 0;
-    list-style: none;
-}
-
-.cert {
-    display: grid;
-    grid-template-columns: 52px minmax(0, 1fr);
-    align-items: center;
-    gap: 14px;
-    padding: 10px 12px 10px 10px;
-    border-radius: var(--radius-sm);
-    background: var(--bg-soft);
-    box-shadow: inset 0 0 0 1px var(--line);
-    color: var(--text);
-    text-decoration: none;
-    transition: box-shadow 0.3s ease, background 0.3s ease;
-}
-
-.cert:hover {
-    background: #fff;
-    box-shadow: inset 0 0 0 1px rgba(9, 0, 64, 0.18), var(--shadow-sm);
-}
-
-.cert-thumb {
-    width: 52px;
-    height: auto;
-    aspect-ratio: 240 / 310;
-    border-radius: 4px;
-    background: #fff;
-    box-shadow: 0 1px 4px rgba(9, 0, 64, 0.18);
-    object-fit: cover;
-}
-
-.cert-body {
-    display: grid;
-    gap: 2px;
-    min-width: 0;
-}
-
-.cert-title {
-    color: var(--navy);
-    font-size: 0.9rem;
-    font-weight: 700;
-    line-height: 1.3;
-}
-
-.cert-meta {
-    color: var(--text-2);
+    background: rgba(255, 255, 255, 0.16);
+    box-shadow: inset 0 0 0 1px rgba(255, 255, 255, 0.28);
+    -webkit-backdrop-filter: blur(10px);
+    backdrop-filter: blur(10px);
+    color: #fff;
     font-size: 0.78rem;
-    line-height: 1.35;
-}
-
-.cert-open {
-    margin-top: 4px;
-    color: var(--accent-ink);
-    font-size: 0.8rem;
     font-weight: 600;
+    line-height: 1.3;
 }
 
-.cert:hover .cert-open {
-    text-decoration: underline;
-    text-underline-offset: 3px;
+.member-links {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 2px 18px;
+    margin-top: 6px;
 }
 
-/* Um Handy sinn d'Kaarte schmuel: kee Virschaubild, Text iwwer déi ganz Breet */
+.member-links .member-link {
+    margin-top: 0;
+}
+
 @media (max-width: 700px) {
-    .member-block {
-        margin-top: 12px;
-        padding-top: 12px;
-    }
-
-    .member-label {
-        margin-bottom: 8px;
-        font-size: 0.66rem;
-    }
-
-    .skill-tags {
+    .member-skills {
+        left: 8px;
+        right: 8px;
+        bottom: 8px;
         gap: 4px;
     }
 
-    .skill-tags li {
-        padding: 4px 8px;
-        font-size: 0.72rem;
+    .member-skills li {
+        padding: 3px 7px;
+        font-size: 0.64rem;
     }
 
-    .cert {
-        grid-template-columns: minmax(0, 1fr);
-        padding: 10px;
-    }
-
-    .cert-thumb {
-        display: none;
-    }
-
-    .cert-title {
-        font-size: 0.8rem;
-    }
-
-    .cert-meta,
-    .cert-open {
-        font-size: 0.72rem;
+    .member-links {
+        gap: 2px 12px;
     }
 }
 
